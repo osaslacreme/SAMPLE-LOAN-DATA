@@ -1,0 +1,51 @@
+Loan_ID,Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area,Loan_Status,TotalIncome
+LP001002,Male,No,0.0,Graduate,No,5849.0,0.0,128.0,360.0,1.0,Urban,Y,5849.0
+LP001003,Male,Yes,1.0,Graduate,No,4583.0,1508.0,128.0,360.0,1.0,Rural,N,6091.0
+LP001005,Male,Yes,0.0,Graduate,Yes,3000.0,0.0,66.0,360.0,1.0,Urban,Y,3000.0
+LP001006,Male,Yes,0.0,Not Graduate,No,2583.0,2358.0,120.0,360.0,1.0,Urban,Y,4941.0
+LP001008,Male,No,0.0,Graduate,No,6000.0,0.0,141.0,360.0,1.0,Urban,Y,6000.0
+LP001011,Male,Yes,2.0,Graduate,Yes,5417.0,4196.0,267.0,360.0,1.0,Urban,Y,9613.0
+LP001013,Male,Yes,0.0,Not Graduate,No,2333.0,1516.0,95.0,360.0,1.0,Urban,Y,3849.0
+LP001014,Male,No,3.0,Graduate,No,3036.0,2504.0,158.0,360.0,0.0,Semiurban,N,5540.0
+LP001018,Male,Yes,2.0,Graduate,No,4006.0,1526.0,168.0,360.0,1.0,Urban,Y,5532.0
+LP001020,Male,Yes,1.0,Graduate,No,12841.0,10968.0,349.0,360.0,1.0,Semiurban,N,23809.0
+LP001024,Male,Yes,2.0,Graduate,No,3200.0,700.0,70.0,360.0,1.0,Urban,Y,3900.0
+LP001027,Male,Yes,0.0,Graduate,No,2254.0,2347.0,96.0,360.0,1.0,Rural,Y,4601.0
+LP001028,Male,Yes,1.0,Graduate,No,3073.0,8106.0,200.0,360.0,1.0,Urban,Y,11179.0
+LP001029,Male,No,0.0,Graduate,No,1853.0,2840.0,114.0,360.0,1.0,Rural,N,4693.0
+LP001030,Male,Yes,2.0,Graduate,No,1299.0,1086.0,17.0,120.0,1.0,Urban,Y,2385.0
+LP001032,Male,No,0.0,Graduate,No,4950.0,0.0,125.0,360.0,1.0,Urban,Y,4950.0
+LP001034,Female,No,0.0,Graduate,No,3596.0,0.0,100.0,240.0,0.4,Urban,Y,3596.0
+LP001036,Male,Yes,0.0,Graduate,No,3510.0,0.0,76.0,360.0,0.0,Urban,N,3510.0
+LP001038,Male,Yes,0.0,Not Graduate,No,4887.0,0.0,133.0,360.0,1.0,Rural,N,4887.0
+LP001041,Male,Yes,0.0,Graduate,No,2600.0,3500.0,115.0,360.0,1.0,Urban,Y,6100.0
+LP001043,Male,Yes,0.0,Graduate,No,7660.0,0.0,104.0,360.0,0.0,Urban,N,7660.0
+LP001046,Male,Yes,1.0,Graduate,No,5955.0,5625.0,315.0,360.0,1.0,Urban,Y,11580.0
+LP001047,Male,Yes,0.0,Graduate,No,2600.0,1911.0,116.0,360.0,1.0,Urban,Y,4511.0
+LP001048,Male,Yes,2.0,Graduate,No,3365.0,1917.0,112.0,360.0,1.0,Rural,Y,5282.0
+LP001051,Male,No,0.0,Not Graduate,No,5582.0,0.0,110.0,360.0,1.0,Urban,Y,5582.0
+LP001054,Male,Yes,0.0,Graduate,Yes,6500.0,0.0,110.0,360.0,1.0,Urban,Y,6500.0
+LP001055,Male,Yes,3.0,Graduate,No,6000.0,0.0,115.0,360.0,1.0,Urban,Y,6000.0
+LP001056,Male,Yes,1.0,Graduate,No,9560.0,0.0,191.0,360.0,1.0,Semiurban,Y,9560.0
+LP001059,Male,Yes,0.0,Graduate,No,4340.0,0.0,137.0,360.0,1.0,Urban,N,4340.0
+LP001067,Male,Yes,2.0,Graduate,No,4200.0,1430.0,129.0,360.0,1.0,Rural,Y,5630.0
+LP001068,Male,Yes,2.0,Graduate,No,10000.0,1666.0,225.0,360.0,1.0,Urban,Y,11666.0
+LP001071,Male,Yes,1.0,Graduate,No,2840.0,0.0,88.0,360.0,1.0,Urban,Y,2840.0
+LP001079,Male,Yes,3.0,Graduate,No,7875.0,0.0,146.0,360.0,0.8,Urban,Y,7875.0
+LP001082,Male,Yes,2.0,Graduate,No,4583.0,0.0,100.0,360.0,1.0,Urban,N,4583.0
+LP001083,Female,No,0.0,Graduate,Yes,4583.0,0.0,155.0,360.0,0.0,Semiurban,N,4583.0
+LP001084,Male,No,0.0,Graduate,No,3750.0,4750.0,176.0,360.0,1.0,Urban,Y,8500.0
+LP001091,Female,Yes,0.0,Graduate,No,3167.0,0.0,74.0,360.0,0.0,Semiurban,Y,3167.0
+LP001094,Male,Yes,0.0,Graduate,No,4692.0,0.0,106.0,360.0,1.0,Rural,Y,4692.0
+LP001096,Male,Yes,2.0,Graduate,No,3500.0,1667.0,114.0,360.0,1.0,Urban,Y,5167.0
+LP001099,Male,No,2.0,Graduate,No,2333.0,0.0,120.0,360.0,0.0,Urban,N,2333.0
+LP001105,Male,Yes,0.0,Graduate,No,3036.0,0.0,120.0,360.0,0.0,Urban,N,3036.0
+LP001107,Male,No,0.0,Graduate,No,1980.0,0.0,60.0,360.0,1.0,Urban,Y,1980.0
+LP001108,Male,Yes,1.0,Graduate,No,6179.0,0.0,115.0,360.0,1.0,Urban,Y,6179.0
+LP001115,Male,Yes,0.0,Graduate,No,8072.0,240.0,253.0,360.0,1.0,Urban,Y,8312.0
+LP001121,Male,Yes,0.0,Graduate,Yes,2400.0,2400.0,123.0,360.0,1.0,Urban,Y,4800.0
+LP001124,Male,Yes,0.0,Graduate,No,3159.0,0.0,25.0,360.0,1.0,Urban,N,3159.0
+LP001128,Male,Yes,2.0,Graduate,No,4000.0,2275.0,144.0,360.0,1.0,Rural,Y,6275.0
+LP001135,Male,Yes,0.0,Graduate,No,6000.0,0.0,180.0,360.0,1.0,Urban,Y,6000.0
+LP001149,Male,Yes,1.0,Graduate,No,5000.0,3166.0,187.0,360.0,1.0,Semiurban,Y,8166.0
+LP001153,Male,Yes,2.0,Graduate,No,2275.0,1845.0,134.0,360.0,1.0,Semiurban,Y,4120.0
